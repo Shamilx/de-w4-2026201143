@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Local scratch / server stdout (the evidence log files under logs/ ARE committed)
+logs/mock_api*.log
+logs/test_*.log
+logs/*.tmp
+screenshots/raw/
+
+# Temporary files
+*.tmp
+.DS_Store
