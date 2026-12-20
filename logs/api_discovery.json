@@ -1,0 +1,89 @@
+{
+  "url": "http://localhost:8000/v1/readings",
+  "date": "2026-11-01",
+  "per_page": 20,
+  "city": "Quba",
+  "pages": [
+    {
+      "page": 1,
+      "items": 20,
+      "city": "Quba"
+    },
+    {
+      "page": 2,
+      "items": 20,
+      "city": "Quba"
+    },
+    {
+      "page": 3,
+      "items": 20,
+      "city": "Quba"
+    },
+    {
+      "page": 4,
+      "items": 20,
+      "city": "Quba"
+    },
+    {
+      "page": 5,
+      "items": 20,
+      "city": "Quba"
+    },
+    {
+      "page": 6,
+      "items": 20,
+      "city": "Quba"
+    },
+    {
+      "page": 7,
+      "items": 20,
+      "city": "Quba"
+    },
+    {
+      "page": 8,
+      "items": 4,
+      "city": "Quba"
+    }
+  ],
+  "page_count": 8,
+  "records": 144,
+  "statuses_seen": {
+    "200": 17,
+    "404": 1,
+    "429": 2,
+    "503": 2
+  },
+  "error_samples": {
+    "429": {
+      "status": 429,
+      "headers": {
+        "Server": "BaseHTTP/0.6 Python/3.13.2",
+        "Date": "Sun, 20 Dec 2026 05:49:17 GMT",
+        "Retry-After": "2"
+      },
+      "body": ""
+    },
+    "503": {
+      "status": 503,
+      "headers": {
+        "Server": "BaseHTTP/0.6 Python/3.13.2",
+        "Date": "Sun, 20 Dec 2026 05:49:17 GMT",
+        "Connection": "close",
+        "Content-Type": "text/html;charset=utf-8",
+        "Content-Length": "367"
+      },
+      "body": "<!DOCTYPE HTML>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\">\n        <title>Error response</title>\n    </head>\n    <body>\n        <h1>Error response</h1>\n        <p>Error code: 503</p>\n        <p>Message: Service Unavailable.<"
+    },
+    "404": {
+      "status": 404,
+      "headers": {
+        "Server": "BaseHTTP/0.6 Python/3.13.2",
+        "Date": "Sun, 20 Dec 2026 05:49:17 GMT",
+        "Connection": "close",
+        "Content-Type": "text/html;charset=utf-8",
+        "Content-Length": "330"
+      },
+      "body": "<!DOCTYPE HTML>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\">\n        <title>Error response</title>\n    </head>\n    <body>\n        <h1>Error response</h1>\n        <p>Error code: 404</p>\n        <p>Message: Not Found.</p>\n      "
+    }
+  }
+}
