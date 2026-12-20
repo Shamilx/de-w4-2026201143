@@ -1,0 +1,68 @@
+{
+  "day": "2026-11-06",
+  "city": "Quba",
+  "source": "http://localhost:8000/v1/readings",
+  "student_id": "2026201143",
+  "per_page": 20,
+  "pages": 8,
+  "records": 144,
+  "extracted_at": "2026-12-20T05:47:56+00:00",
+  "page_files": [
+    {
+      "page": 1,
+      "file": "page_001.json",
+      "bytes": 1943,
+      "sha256": "e75a0bf1ea253c8097ebf1c84c07081f6f83554c5fa9f0c33a47d85d3164f02a",
+      "items": 20
+    },
+    {
+      "page": 2,
+      "file": "page_002.json",
+      "bytes": 1951,
+      "sha256": "1fc2411658179556347d42c302a4c7317a3a1d40ff973c7d7085ced638216251",
+      "items": 20
+    },
+    {
+      "page": 3,
+      "file": "page_003.json",
+      "bytes": 1949,
+      "sha256": "e3882b71084f24d27fa7d12cf14b5da6061f743ab15868ac94057b751dacb68a",
+      "items": 20
+    },
+    {
+      "page": 4,
+      "file": "page_004.json",
+      "bytes": 1938,
+      "sha256": "d85da9fb3b53414f4c8398d534d7de9ac81772e58d87cd6bc94c9a6b25f1b57c",
+      "items": 20
+    },
+    {
+      "page": 5,
+      "file": "page_005.json",
+      "bytes": 1942,
+      "sha256": "646c23ae6131f170acb548c25a32436b7dd105b0153f989af11cafe3ea981325",
+      "items": 20
+    },
+    {
+      "page": 6,
+      "file": "page_006.json",
+      "bytes": 1946,
+      "sha256": "33f718966798303e177765dfe3cac0625153b9144adb936e9a568afedf8d0ba3",
+      "items": 20
+    },
+    {
+      "page": 7,
+      "file": "page_007.json",
+      "bytes": 1950,
+      "sha256": "9c708c659fc063a7e77f5da8cd9a3d0893070d7b06980f721e0dd2b3c7bdf76e",
+      "items": 20
+    },
+    {
+      "page": 8,
+      "file": "page_008.json",
+      "bytes": 419,
+      "sha256": "4e9404addbed284e12ff3e8d53576c3363c51eceba065598cf84c080d0e25788",
+      "items": 4
+    }
+  ]
+}
