@@ -1,0 +1,141 @@
+2026-12-20 09:47:39 INFO    BACKFILL_START {"dag_id": "week4_2026201143", "start": "2026-11-01", "end": "2026-11-07", "days": ["2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07"], "task_retries": 4, "task_retry_delay_s": 5.0}
+2026-12-20 09:47:39 INFO    dag=week4_2026201143 run=scheduled__2026-11-01T00:00:00+00:00__b7c830e1 day=2026-11-01 task=extract attempt=1 START
+2026-12-20 09:47:39 INFO    run=scheduled__2026-11-01T00:00:00+00:00__b7c830e1 day=2026-11-01 page=1 status=200 items=20 attempts=1
+2026-12-20 09:47:39 WARNING run=scheduled__2026-11-01T00:00:00+00:00__b7c830e1 day=2026-11-01 page=2 attempt=1/6 status=429 retry_after=2s wait=2.06s retry=1
+2026-12-20 09:47:41 INFO    run=scheduled__2026-11-01T00:00:00+00:00__b7c830e1 day=2026-11-01 page=2 status=200 items=20 attempts=2
+2026-12-20 09:47:41 INFO    run=scheduled__2026-11-01T00:00:00+00:00__b7c830e1 day=2026-11-01 page=3 status=200 items=20 attempts=1
+2026-12-20 09:47:41 INFO    run=scheduled__2026-11-01T00:00:00+00:00__b7c830e1 day=2026-11-01 page=4 status=200 items=20 attempts=1
+2026-12-20 09:47:41 INFO    run=scheduled__2026-11-01T00:00:00+00:00__b7c830e1 day=2026-11-01 page=5 status=200 items=20 attempts=1
+2026-12-20 09:47:41 INFO    run=scheduled__2026-11-01T00:00:00+00:00__b7c830e1 day=2026-11-01 page=6 status=200 items=20 attempts=1
+2026-12-20 09:47:41 INFO    run=scheduled__2026-11-01T00:00:00+00:00__b7c830e1 day=2026-11-01 page=7 status=200 items=20 attempts=1
+2026-12-20 09:47:41 INFO    run=scheduled__2026-11-01T00:00:00+00:00__b7c830e1 day=2026-11-01 page=8 status=200 items=4 attempts=1
+2026-12-20 09:47:41 INFO    EXTRACT_SUMMARY {"day": "2026-11-01", "city": "Quba", "pages": 8, "records": 144, "requests": 9, "status_429": 1, "status_503": 0, "retries": 1, "longest_wait_s": 2.058}
+2026-12-20 09:47:41 INFO    dag=week4_2026201143 run=scheduled__2026-11-01T00:00:00+00:00__b7c830e1 day=2026-11-01 task=extract attempt=1 SUCCESS
+2026-12-20 09:47:41 INFO    dag=week4_2026201143 run=scheduled__2026-11-01T00:00:00+00:00__b7c830e1 day=2026-11-01 task=transform attempt=1 START
+2026-12-20 09:47:41 INFO    TRANSFORM_SUMMARY {"day": "2026-11-01", "rows": 144, "sensors": 6, "gold_rows": 6, "city": "Quba", "silver": "C:\\Users\\user\\de-w4-2026201143\\data\\silver\\day=2026-11-01\\readings.parquet", "gold": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\day=2026-11-01\\gold.parquet"}
+2026-12-20 09:47:41 INFO    dag=week4_2026201143 run=scheduled__2026-11-01T00:00:00+00:00__b7c830e1 day=2026-11-01 task=transform attempt=1 SUCCESS
+2026-12-20 09:47:41 INFO    dag=week4_2026201143 run=scheduled__2026-11-01T00:00:00+00:00__b7c830e1 day=2026-11-01 task=load attempt=1 START
+2026-12-20 09:47:41 INFO    LOAD_SUMMARY {"day": "2026-11-01", "rows": 6, "count_before": 42, "count_after": 42, "day_count_before": 6, "day_count_after": 6, "checksum_before": "30072bcbde2b3b11", "checksum_after": "30072bcbde2b3b11", "unchanged": true, "table": "gold_sensor_day", "conflict_key": ["sensor", "day"], "db": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\warehouse.db"}
+2026-12-20 09:47:41 INFO    dag=week4_2026201143 run=scheduled__2026-11-01T00:00:00+00:00__b7c830e1 day=2026-11-01 task=load attempt=1 SUCCESS
+2026-12-20 09:47:41 INFO    dag=week4_2026201143 run=scheduled__2026-11-01T00:00:00+00:00__b7c830e1 day=2026-11-01 RUN_SUCCESS requests=9 429=1 503=0 retries=1
+2026-12-20 09:47:41 INFO    dag=week4_2026201143 run=scheduled__2026-11-02T00:00:00+00:00__f39f62fb day=2026-11-02 task=extract attempt=1 START
+2026-12-20 09:47:41 INFO    run=scheduled__2026-11-02T00:00:00+00:00__f39f62fb day=2026-11-02 page=1 status=200 items=20 attempts=1
+2026-12-20 09:47:41 WARNING run=scheduled__2026-11-02T00:00:00+00:00__f39f62fb day=2026-11-02 page=2 attempt=1/6 status=503 retry_after=none wait=0.81s retry=1
+2026-12-20 09:47:42 INFO    run=scheduled__2026-11-02T00:00:00+00:00__f39f62fb day=2026-11-02 page=2 status=200 items=20 attempts=2
+2026-12-20 09:47:42 INFO    run=scheduled__2026-11-02T00:00:00+00:00__f39f62fb day=2026-11-02 page=3 status=200 items=20 attempts=1
+2026-12-20 09:47:42 WARNING run=scheduled__2026-11-02T00:00:00+00:00__f39f62fb day=2026-11-02 page=4 attempt=1/6 status=503 retry_after=none wait=0.78s retry=2
+2026-12-20 09:47:43 INFO    run=scheduled__2026-11-02T00:00:00+00:00__f39f62fb day=2026-11-02 page=4 status=200 items=20 attempts=2
+2026-12-20 09:47:43 INFO    run=scheduled__2026-11-02T00:00:00+00:00__f39f62fb day=2026-11-02 page=5 status=200 items=20 attempts=1
+2026-12-20 09:47:43 WARNING run=scheduled__2026-11-02T00:00:00+00:00__f39f62fb day=2026-11-02 page=6 attempt=1/6 status=503 retry_after=none wait=0.74s retry=3
+2026-12-20 09:47:43 INFO    run=scheduled__2026-11-02T00:00:00+00:00__f39f62fb day=2026-11-02 page=6 status=200 items=20 attempts=2
+2026-12-20 09:47:43 INFO    run=scheduled__2026-11-02T00:00:00+00:00__f39f62fb day=2026-11-02 page=7 status=200 items=20 attempts=1
+2026-12-20 09:47:43 INFO    run=scheduled__2026-11-02T00:00:00+00:00__f39f62fb day=2026-11-02 page=8 status=200 items=4 attempts=1
+2026-12-20 09:47:43 INFO    EXTRACT_SUMMARY {"day": "2026-11-02", "city": "Quba", "pages": 8, "records": 144, "requests": 11, "status_429": 0, "status_503": 3, "retries": 3, "longest_wait_s": 0.811}
+2026-12-20 09:47:43 INFO    dag=week4_2026201143 run=scheduled__2026-11-02T00:00:00+00:00__f39f62fb day=2026-11-02 task=extract attempt=1 SUCCESS
+2026-12-20 09:47:43 INFO    dag=week4_2026201143 run=scheduled__2026-11-02T00:00:00+00:00__f39f62fb day=2026-11-02 task=transform attempt=1 START
+2026-12-20 09:47:43 INFO    TRANSFORM_SUMMARY {"day": "2026-11-02", "rows": 144, "sensors": 6, "gold_rows": 6, "city": "Quba", "silver": "C:\\Users\\user\\de-w4-2026201143\\data\\silver\\day=2026-11-02\\readings.parquet", "gold": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\day=2026-11-02\\gold.parquet"}
+2026-12-20 09:47:43 INFO    dag=week4_2026201143 run=scheduled__2026-11-02T00:00:00+00:00__f39f62fb day=2026-11-02 task=transform attempt=1 SUCCESS
+2026-12-20 09:47:43 INFO    dag=week4_2026201143 run=scheduled__2026-11-02T00:00:00+00:00__f39f62fb day=2026-11-02 task=load attempt=1 START
+2026-12-20 09:47:43 INFO    LOAD_SUMMARY {"day": "2026-11-02", "rows": 6, "count_before": 42, "count_after": 42, "day_count_before": 6, "day_count_after": 6, "checksum_before": "6a76bbf66eba8055", "checksum_after": "6a76bbf66eba8055", "unchanged": true, "table": "gold_sensor_day", "conflict_key": ["sensor", "day"], "db": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\warehouse.db"}
+2026-12-20 09:47:43 INFO    dag=week4_2026201143 run=scheduled__2026-11-02T00:00:00+00:00__f39f62fb day=2026-11-02 task=load attempt=1 SUCCESS
+2026-12-20 09:47:43 INFO    dag=week4_2026201143 run=scheduled__2026-11-02T00:00:00+00:00__f39f62fb day=2026-11-02 RUN_SUCCESS requests=11 429=0 503=3 retries=3
+2026-12-20 09:47:43 INFO    dag=week4_2026201143 run=scheduled__2026-11-03T00:00:00+00:00__e6428a8d day=2026-11-03 task=extract attempt=1 START
+2026-12-20 09:47:43 INFO    run=scheduled__2026-11-03T00:00:00+00:00__e6428a8d day=2026-11-03 page=1 status=200 items=20 attempts=1
+2026-12-20 09:47:43 INFO    run=scheduled__2026-11-03T00:00:00+00:00__e6428a8d day=2026-11-03 page=2 status=200 items=20 attempts=1
+2026-12-20 09:47:43 INFO    run=scheduled__2026-11-03T00:00:00+00:00__e6428a8d day=2026-11-03 page=3 status=200 items=20 attempts=1
+2026-12-20 09:47:43 WARNING run=scheduled__2026-11-03T00:00:00+00:00__e6428a8d day=2026-11-03 page=4 attempt=1/6 status=503 retry_after=none wait=0.99s retry=1
+2026-12-20 09:47:44 INFO    run=scheduled__2026-11-03T00:00:00+00:00__e6428a8d day=2026-11-03 page=4 status=200 items=20 attempts=2
+2026-12-20 09:47:44 INFO    run=scheduled__2026-11-03T00:00:00+00:00__e6428a8d day=2026-11-03 page=5 status=200 items=20 attempts=1
+2026-12-20 09:47:44 WARNING run=scheduled__2026-11-03T00:00:00+00:00__e6428a8d day=2026-11-03 page=6 attempt=1/6 status=503 retry_after=none wait=0.79s retry=2
+2026-12-20 09:47:45 INFO    run=scheduled__2026-11-03T00:00:00+00:00__e6428a8d day=2026-11-03 page=6 status=200 items=20 attempts=2
+2026-12-20 09:47:45 WARNING run=scheduled__2026-11-03T00:00:00+00:00__e6428a8d day=2026-11-03 page=7 attempt=1/6 status=429 retry_after=2s wait=2.01s retry=3
+2026-12-20 09:47:47 INFO    run=scheduled__2026-11-03T00:00:00+00:00__e6428a8d day=2026-11-03 page=7 status=200 items=20 attempts=2
+2026-12-20 09:47:47 INFO    run=scheduled__2026-11-03T00:00:00+00:00__e6428a8d day=2026-11-03 page=8 status=200 items=4 attempts=1
+2026-12-20 09:47:47 INFO    EXTRACT_SUMMARY {"day": "2026-11-03", "city": "Quba", "pages": 8, "records": 144, "requests": 11, "status_429": 1, "status_503": 2, "retries": 3, "longest_wait_s": 2.008}
+2026-12-20 09:47:47 INFO    dag=week4_2026201143 run=scheduled__2026-11-03T00:00:00+00:00__e6428a8d day=2026-11-03 task=extract attempt=1 SUCCESS
+2026-12-20 09:47:47 INFO    dag=week4_2026201143 run=scheduled__2026-11-03T00:00:00+00:00__e6428a8d day=2026-11-03 task=transform attempt=1 START
+2026-12-20 09:47:47 INFO    TRANSFORM_SUMMARY {"day": "2026-11-03", "rows": 144, "sensors": 6, "gold_rows": 6, "city": "Quba", "silver": "C:\\Users\\user\\de-w4-2026201143\\data\\silver\\day=2026-11-03\\readings.parquet", "gold": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\day=2026-11-03\\gold.parquet"}
+2026-12-20 09:47:47 INFO    dag=week4_2026201143 run=scheduled__2026-11-03T00:00:00+00:00__e6428a8d day=2026-11-03 task=transform attempt=1 SUCCESS
+2026-12-20 09:47:47 INFO    dag=week4_2026201143 run=scheduled__2026-11-03T00:00:00+00:00__e6428a8d day=2026-11-03 task=load attempt=1 START
+2026-12-20 09:47:47 INFO    LOAD_SUMMARY {"day": "2026-11-03", "rows": 6, "count_before": 42, "count_after": 42, "day_count_before": 6, "day_count_after": 6, "checksum_before": "3f471ca972e97578", "checksum_after": "3f471ca972e97578", "unchanged": true, "table": "gold_sensor_day", "conflict_key": ["sensor", "day"], "db": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\warehouse.db"}
+2026-12-20 09:47:47 INFO    dag=week4_2026201143 run=scheduled__2026-11-03T00:00:00+00:00__e6428a8d day=2026-11-03 task=load attempt=1 SUCCESS
+2026-12-20 09:47:47 INFO    dag=week4_2026201143 run=scheduled__2026-11-03T00:00:00+00:00__e6428a8d day=2026-11-03 RUN_SUCCESS requests=11 429=1 503=2 retries=3
+2026-12-20 09:47:47 INFO    dag=week4_2026201143 run=scheduled__2026-11-04T00:00:00+00:00__97a00716 day=2026-11-04 task=extract attempt=1 START
+2026-12-20 09:47:47 INFO    run=scheduled__2026-11-04T00:00:00+00:00__97a00716 day=2026-11-04 page=1 status=200 items=20 attempts=1
+2026-12-20 09:47:47 INFO    run=scheduled__2026-11-04T00:00:00+00:00__97a00716 day=2026-11-04 page=2 status=200 items=20 attempts=1
+2026-12-20 09:47:47 INFO    run=scheduled__2026-11-04T00:00:00+00:00__97a00716 day=2026-11-04 page=3 status=200 items=20 attempts=1
+2026-12-20 09:47:47 INFO    run=scheduled__2026-11-04T00:00:00+00:00__97a00716 day=2026-11-04 page=4 status=200 items=20 attempts=1
+2026-12-20 09:47:47 INFO    run=scheduled__2026-11-04T00:00:00+00:00__97a00716 day=2026-11-04 page=5 status=200 items=20 attempts=1
+2026-12-20 09:47:47 INFO    run=scheduled__2026-11-04T00:00:00+00:00__97a00716 day=2026-11-04 page=6 status=200 items=20 attempts=1
+2026-12-20 09:47:47 INFO    run=scheduled__2026-11-04T00:00:00+00:00__97a00716 day=2026-11-04 page=7 status=200 items=20 attempts=1
+2026-12-20 09:47:47 INFO    run=scheduled__2026-11-04T00:00:00+00:00__97a00716 day=2026-11-04 page=8 status=200 items=4 attempts=1
+2026-12-20 09:47:47 INFO    EXTRACT_SUMMARY {"day": "2026-11-04", "city": "Quba", "pages": 8, "records": 144, "requests": 8, "status_429": 0, "status_503": 0, "retries": 0, "longest_wait_s": 0.0}
+2026-12-20 09:47:47 INFO    dag=week4_2026201143 run=scheduled__2026-11-04T00:00:00+00:00__97a00716 day=2026-11-04 task=extract attempt=1 SUCCESS
+2026-12-20 09:47:47 INFO    dag=week4_2026201143 run=scheduled__2026-11-04T00:00:00+00:00__97a00716 day=2026-11-04 task=transform attempt=1 START
+2026-12-20 09:47:47 INFO    TRANSFORM_SUMMARY {"day": "2026-11-04", "rows": 144, "sensors": 6, "gold_rows": 6, "city": "Quba", "silver": "C:\\Users\\user\\de-w4-2026201143\\data\\silver\\day=2026-11-04\\readings.parquet", "gold": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\day=2026-11-04\\gold.parquet"}
+2026-12-20 09:47:47 INFO    dag=week4_2026201143 run=scheduled__2026-11-04T00:00:00+00:00__97a00716 day=2026-11-04 task=transform attempt=1 SUCCESS
+2026-12-20 09:47:47 INFO    dag=week4_2026201143 run=scheduled__2026-11-04T00:00:00+00:00__97a00716 day=2026-11-04 task=load attempt=1 START
+2026-12-20 09:47:47 INFO    LOAD_SUMMARY {"day": "2026-11-04", "rows": 6, "count_before": 42, "count_after": 42, "day_count_before": 6, "day_count_after": 6, "checksum_before": "9b5bd347d4d5f27b", "checksum_after": "9b5bd347d4d5f27b", "unchanged": true, "table": "gold_sensor_day", "conflict_key": ["sensor", "day"], "db": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\warehouse.db"}
+2026-12-20 09:47:47 INFO    dag=week4_2026201143 run=scheduled__2026-11-04T00:00:00+00:00__97a00716 day=2026-11-04 task=load attempt=1 SUCCESS
+2026-12-20 09:47:47 INFO    dag=week4_2026201143 run=scheduled__2026-11-04T00:00:00+00:00__97a00716 day=2026-11-04 RUN_SUCCESS requests=8 429=0 503=0 retries=0
+2026-12-20 09:47:47 INFO    dag=week4_2026201143 run=scheduled__2026-11-05T00:00:00+00:00__5e1d4d51 day=2026-11-05 task=extract attempt=1 START
+2026-12-20 09:47:47 INFO    run=scheduled__2026-11-05T00:00:00+00:00__5e1d4d51 day=2026-11-05 page=1 status=200 items=20 attempts=1
+2026-12-20 09:47:47 INFO    run=scheduled__2026-11-05T00:00:00+00:00__5e1d4d51 day=2026-11-05 page=2 status=200 items=20 attempts=1
+2026-12-20 09:47:47 WARNING run=scheduled__2026-11-05T00:00:00+00:00__5e1d4d51 day=2026-11-05 page=3 attempt=1/6 status=503 retry_after=none wait=0.65s retry=1
+2026-12-20 09:47:48 INFO    run=scheduled__2026-11-05T00:00:00+00:00__5e1d4d51 day=2026-11-05 page=3 status=200 items=20 attempts=2
+2026-12-20 09:47:48 INFO    run=scheduled__2026-11-05T00:00:00+00:00__5e1d4d51 day=2026-11-05 page=4 status=200 items=20 attempts=1
+2026-12-20 09:47:48 INFO    run=scheduled__2026-11-05T00:00:00+00:00__5e1d4d51 day=2026-11-05 page=5 status=200 items=20 attempts=1
+2026-12-20 09:47:48 INFO    run=scheduled__2026-11-05T00:00:00+00:00__5e1d4d51 day=2026-11-05 page=6 status=200 items=20 attempts=1
+2026-12-20 09:47:48 INFO    run=scheduled__2026-11-05T00:00:00+00:00__5e1d4d51 day=2026-11-05 page=7 status=200 items=20 attempts=1
+2026-12-20 09:47:48 WARNING run=scheduled__2026-11-05T00:00:00+00:00__5e1d4d51 day=2026-11-05 page=8 attempt=1/6 status=503 retry_after=none wait=0.79s retry=2
+2026-12-20 09:47:49 INFO    run=scheduled__2026-11-05T00:00:00+00:00__5e1d4d51 day=2026-11-05 page=8 status=200 items=4 attempts=2
+2026-12-20 09:47:49 INFO    EXTRACT_SUMMARY {"day": "2026-11-05", "city": "Quba", "pages": 8, "records": 144, "requests": 10, "status_429": 0, "status_503": 2, "retries": 2, "longest_wait_s": 0.789}
+2026-12-20 09:47:49 INFO    dag=week4_2026201143 run=scheduled__2026-11-05T00:00:00+00:00__5e1d4d51 day=2026-11-05 task=extract attempt=1 SUCCESS
+2026-12-20 09:47:49 INFO    dag=week4_2026201143 run=scheduled__2026-11-05T00:00:00+00:00__5e1d4d51 day=2026-11-05 task=transform attempt=1 START
+2026-12-20 09:47:49 INFO    TRANSFORM_SUMMARY {"day": "2026-11-05", "rows": 144, "sensors": 6, "gold_rows": 6, "city": "Quba", "silver": "C:\\Users\\user\\de-w4-2026201143\\data\\silver\\day=2026-11-05\\readings.parquet", "gold": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\day=2026-11-05\\gold.parquet"}
+2026-12-20 09:47:49 INFO    dag=week4_2026201143 run=scheduled__2026-11-05T00:00:00+00:00__5e1d4d51 day=2026-11-05 task=transform attempt=1 SUCCESS
+2026-12-20 09:47:49 INFO    dag=week4_2026201143 run=scheduled__2026-11-05T00:00:00+00:00__5e1d4d51 day=2026-11-05 task=load attempt=1 START
+2026-12-20 09:47:49 INFO    LOAD_SUMMARY {"day": "2026-11-05", "rows": 6, "count_before": 42, "count_after": 42, "day_count_before": 6, "day_count_after": 6, "checksum_before": "5cbc5d5b103c6dbe", "checksum_after": "5cbc5d5b103c6dbe", "unchanged": true, "table": "gold_sensor_day", "conflict_key": ["sensor", "day"], "db": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\warehouse.db"}
+2026-12-20 09:47:49 INFO    dag=week4_2026201143 run=scheduled__2026-11-05T00:00:00+00:00__5e1d4d51 day=2026-11-05 task=load attempt=1 SUCCESS
+2026-12-20 09:47:49 INFO    dag=week4_2026201143 run=scheduled__2026-11-05T00:00:00+00:00__5e1d4d51 day=2026-11-05 RUN_SUCCESS requests=10 429=0 503=2 retries=2
+2026-12-20 09:47:49 INFO    dag=week4_2026201143 run=scheduled__2026-11-06T00:00:00+00:00__5593d2dc day=2026-11-06 task=extract attempt=1 START
+2026-12-20 09:47:49 WARNING run=scheduled__2026-11-06T00:00:00+00:00__5593d2dc day=2026-11-06 page=1 attempt=1/6 status=429 retry_after=2s wait=2.14s retry=1
+2026-12-20 09:47:51 INFO    run=scheduled__2026-11-06T00:00:00+00:00__5593d2dc day=2026-11-06 page=1 status=200 items=20 attempts=2
+2026-12-20 09:47:51 INFO    run=scheduled__2026-11-06T00:00:00+00:00__5593d2dc day=2026-11-06 page=2 status=200 items=20 attempts=1
+2026-12-20 09:47:51 INFO    run=scheduled__2026-11-06T00:00:00+00:00__5593d2dc day=2026-11-06 page=3 status=200 items=20 attempts=1
+2026-12-20 09:47:51 WARNING run=scheduled__2026-11-06T00:00:00+00:00__5593d2dc day=2026-11-06 page=4 attempt=1/6 status=503 retry_after=none wait=0.53s retry=2
+2026-12-20 09:47:52 INFO    run=scheduled__2026-11-06T00:00:00+00:00__5593d2dc day=2026-11-06 page=4 status=200 items=20 attempts=2
+2026-12-20 09:47:52 WARNING run=scheduled__2026-11-06T00:00:00+00:00__5593d2dc day=2026-11-06 page=5 attempt=1/6 status=429 retry_after=2s wait=2.15s retry=3
+2026-12-20 09:47:54 INFO    run=scheduled__2026-11-06T00:00:00+00:00__5593d2dc day=2026-11-06 page=5 status=200 items=20 attempts=2
+2026-12-20 09:47:54 WARNING run=scheduled__2026-11-06T00:00:00+00:00__5593d2dc day=2026-11-06 page=6 attempt=1/6 status=429 retry_after=2s wait=2.12s retry=4
+2026-12-20 09:47:56 INFO    run=scheduled__2026-11-06T00:00:00+00:00__5593d2dc day=2026-11-06 page=6 status=200 items=20 attempts=2
+2026-12-20 09:47:56 INFO    run=scheduled__2026-11-06T00:00:00+00:00__5593d2dc day=2026-11-06 page=7 status=200 items=20 attempts=1
+2026-12-20 09:47:56 INFO    run=scheduled__2026-11-06T00:00:00+00:00__5593d2dc day=2026-11-06 page=8 status=200 items=4 attempts=1
+2026-12-20 09:47:56 INFO    EXTRACT_SUMMARY {"day": "2026-11-06", "city": "Quba", "pages": 8, "records": 144, "requests": 12, "status_429": 3, "status_503": 1, "retries": 4, "longest_wait_s": 2.146}
+2026-12-20 09:47:56 INFO    dag=week4_2026201143 run=scheduled__2026-11-06T00:00:00+00:00__5593d2dc day=2026-11-06 task=extract attempt=1 SUCCESS
+2026-12-20 09:47:56 INFO    dag=week4_2026201143 run=scheduled__2026-11-06T00:00:00+00:00__5593d2dc day=2026-11-06 task=transform attempt=1 START
+2026-12-20 09:47:56 INFO    TRANSFORM_SUMMARY {"day": "2026-11-06", "rows": 144, "sensors": 6, "gold_rows": 6, "city": "Quba", "silver": "C:\\Users\\user\\de-w4-2026201143\\data\\silver\\day=2026-11-06\\readings.parquet", "gold": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\day=2026-11-06\\gold.parquet"}
+2026-12-20 09:47:56 INFO    dag=week4_2026201143 run=scheduled__2026-11-06T00:00:00+00:00__5593d2dc day=2026-11-06 task=transform attempt=1 SUCCESS
+2026-12-20 09:47:56 INFO    dag=week4_2026201143 run=scheduled__2026-11-06T00:00:00+00:00__5593d2dc day=2026-11-06 task=load attempt=1 START
+2026-12-20 09:47:56 INFO    LOAD_SUMMARY {"day": "2026-11-06", "rows": 6, "count_before": 42, "count_after": 42, "day_count_before": 6, "day_count_after": 6, "checksum_before": "dc24a48099a53a17", "checksum_after": "dc24a48099a53a17", "unchanged": true, "table": "gold_sensor_day", "conflict_key": ["sensor", "day"], "db": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\warehouse.db"}
+2026-12-20 09:47:56 INFO    dag=week4_2026201143 run=scheduled__2026-11-06T00:00:00+00:00__5593d2dc day=2026-11-06 task=load attempt=1 SUCCESS
+2026-12-20 09:47:56 INFO    dag=week4_2026201143 run=scheduled__2026-11-06T00:00:00+00:00__5593d2dc day=2026-11-06 RUN_SUCCESS requests=12 429=3 503=1 retries=4
+2026-12-20 09:47:56 INFO    dag=week4_2026201143 run=scheduled__2026-11-07T00:00:00+00:00__38df1a1f day=2026-11-07 task=extract attempt=1 START
+2026-12-20 09:47:56 INFO    run=scheduled__2026-11-07T00:00:00+00:00__38df1a1f day=2026-11-07 page=1 status=200 items=20 attempts=1
+2026-12-20 09:47:56 INFO    run=scheduled__2026-11-07T00:00:00+00:00__38df1a1f day=2026-11-07 page=2 status=200 items=20 attempts=1
+2026-12-20 09:47:56 INFO    run=scheduled__2026-11-07T00:00:00+00:00__38df1a1f day=2026-11-07 page=3 status=200 items=20 attempts=1
+2026-12-20 09:47:56 INFO    run=scheduled__2026-11-07T00:00:00+00:00__38df1a1f day=2026-11-07 page=4 status=200 items=20 attempts=1
+2026-12-20 09:47:56 INFO    run=scheduled__2026-11-07T00:00:00+00:00__38df1a1f day=2026-11-07 page=5 status=200 items=20 attempts=1
+2026-12-20 09:47:56 INFO    run=scheduled__2026-11-07T00:00:00+00:00__38df1a1f day=2026-11-07 page=6 status=200 items=20 attempts=1
+2026-12-20 09:47:56 INFO    run=scheduled__2026-11-07T00:00:00+00:00__38df1a1f day=2026-11-07 page=7 status=200 items=20 attempts=1
+2026-12-20 09:47:56 INFO    run=scheduled__2026-11-07T00:00:00+00:00__38df1a1f day=2026-11-07 page=8 status=200 items=4 attempts=1
+2026-12-20 09:47:56 INFO    EXTRACT_SUMMARY {"day": "2026-11-07", "city": "Quba", "pages": 8, "records": 144, "requests": 8, "status_429": 0, "status_503": 0, "retries": 0, "longest_wait_s": 0.0}
+2026-12-20 09:47:56 INFO    dag=week4_2026201143 run=scheduled__2026-11-07T00:00:00+00:00__38df1a1f day=2026-11-07 task=extract attempt=1 SUCCESS
+2026-12-20 09:47:56 INFO    dag=week4_2026201143 run=scheduled__2026-11-07T00:00:00+00:00__38df1a1f day=2026-11-07 task=transform attempt=1 START
+2026-12-20 09:47:56 INFO    TRANSFORM_SUMMARY {"day": "2026-11-07", "rows": 144, "sensors": 6, "gold_rows": 6, "city": "Quba", "silver": "C:\\Users\\user\\de-w4-2026201143\\data\\silver\\day=2026-11-07\\readings.parquet", "gold": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\day=2026-11-07\\gold.parquet"}
+2026-12-20 09:47:56 INFO    dag=week4_2026201143 run=scheduled__2026-11-07T00:00:00+00:00__38df1a1f day=2026-11-07 task=transform attempt=1 SUCCESS
+2026-12-20 09:47:56 INFO    dag=week4_2026201143 run=scheduled__2026-11-07T00:00:00+00:00__38df1a1f day=2026-11-07 task=load attempt=1 START
+2026-12-20 09:47:56 INFO    LOAD_SUMMARY {"day": "2026-11-07", "rows": 6, "count_before": 42, "count_after": 42, "day_count_before": 6, "day_count_after": 6, "checksum_before": "88d915e67b4b0a9a", "checksum_after": "88d915e67b4b0a9a", "unchanged": true, "table": "gold_sensor_day", "conflict_key": ["sensor", "day"], "db": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\warehouse.db"}
+2026-12-20 09:47:56 INFO    dag=week4_2026201143 run=scheduled__2026-11-07T00:00:00+00:00__38df1a1f day=2026-11-07 task=load attempt=1 SUCCESS
+2026-12-20 09:47:56 INFO    dag=week4_2026201143 run=scheduled__2026-11-07T00:00:00+00:00__38df1a1f day=2026-11-07 RUN_SUCCESS requests=8 429=0 503=0 retries=0
+2026-12-20 09:47:56 INFO    BACKFILL_SUMMARY {"total": 7, "success": 7, "failed": 0, "requests": 69, "status_429": 5, "status_503": 8, "retries": 13, "longest_wait_s": 2.146}

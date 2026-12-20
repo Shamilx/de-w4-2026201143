@@ -1,0 +1,26 @@
+# Optional: run the real Airflow UI/backfill in Docker.
+#   docker compose up -d
+#   docker compose exec airflow airflow dags backfill week4_2026201143 -s 2026-11-01 -e 2026-11-08
+# UI: http://localhost:8080 (admin / see `docker compose logs airflow | findstr password`)
+x-airflow-common: &airflow-common
+  image: apache/airflow:2.10.5
+  environment:
+    AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+    AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/dags
+    AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "false"
+    AIRFLOW__CORE__DEFAULT_TIMEZONE: UTC
+    PYTHONPATH: /opt/airflow
+    _PIP_ADDITIONAL_REQUIREMENTS: "pandas pyarrow requests"
+  volumes:
+    - ./dags:/opt/airflow/dags
+    - ./src:/opt/airflow/src
+    - ./data:/opt/airflow/data
+    - ./logs:/opt/airflow/logs
+  user: "${AIRFLOW_UID:-50000}:0"
+
+services:
+  airflow:
+    <<: *airflow-common
+    command: standalone
+    ports:
+      - "8080:8080"

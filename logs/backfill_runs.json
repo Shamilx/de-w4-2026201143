@@ -1,0 +1,358 @@
+{
+  "dag_id": "week4_2026201143",
+  "start": "2026-11-01",
+  "end": "2026-11-07",
+  "generated_at": "2026-12-20T05:47:56+00:00",
+  "runs": [
+    {
+      "dag_id": "week4_2026201143",
+      "run_id": "scheduled__2026-11-01T00:00:00+00:00__b7c830e1",
+      "day": "2026-11-01",
+      "logical_date": "2026-11-01T00:00:00+00:00",
+      "state": "success",
+      "started_at": "2026-12-20T05:47:39+00:00",
+      "finished_at": "2026-12-20T05:47:41+00:00",
+      "tasks": {
+        "extract": {
+          "state": "success",
+          "attempts": 1,
+          "pages": 8,
+          "records": 144
+        },
+        "transform": {
+          "state": "success",
+          "attempts": 1,
+          "rows": 144,
+          "sensors": 6
+        },
+        "load": {
+          "state": "success",
+          "attempts": 1,
+          "rows": 6,
+          "unchanged": true
+        }
+      },
+      "error": null,
+      "stats": {
+        "day": "2026-11-01",
+        "requests": 9,
+        "status_200": 8,
+        "status_429": 1,
+        "status_503": 0,
+        "status_other": 0,
+        "network_errors": 0,
+        "retries": 1,
+        "pages": 8,
+        "records": 144,
+        "waits_s": [
+          2.058
+        ],
+        "started_at": "2026-12-20T05:47:39+00:00",
+        "finished_at": "2026-12-20T05:47:41+00:00",
+        "longest_wait_s": 2.058
+      }
+    },
+    {
+      "dag_id": "week4_2026201143",
+      "run_id": "scheduled__2026-11-02T00:00:00+00:00__f39f62fb",
+      "day": "2026-11-02",
+      "logical_date": "2026-11-02T00:00:00+00:00",
+      "state": "success",
+      "started_at": "2026-12-20T05:47:41+00:00",
+      "finished_at": "2026-12-20T05:47:43+00:00",
+      "tasks": {
+        "extract": {
+          "state": "success",
+          "attempts": 1,
+          "pages": 8,
+          "records": 144
+        },
+        "transform": {
+          "state": "success",
+          "attempts": 1,
+          "rows": 144,
+          "sensors": 6
+        },
+        "load": {
+          "state": "success",
+          "attempts": 1,
+          "rows": 6,
+          "unchanged": true
+        }
+      },
+      "error": null,
+      "stats": {
+        "day": "2026-11-02",
+        "requests": 11,
+        "status_200": 8,
+        "status_429": 0,
+        "status_503": 3,
+        "status_other": 0,
+        "network_errors": 0,
+        "retries": 3,
+        "pages": 8,
+        "records": 144,
+        "waits_s": [
+          0.811,
+          0.779,
+          0.741
+        ],
+        "started_at": "2026-12-20T05:47:41+00:00",
+        "finished_at": "2026-12-20T05:47:43+00:00",
+        "longest_wait_s": 0.811
+      }
+    },
+    {
+      "dag_id": "week4_2026201143",
+      "run_id": "scheduled__2026-11-03T00:00:00+00:00__e6428a8d",
+      "day": "2026-11-03",
+      "logical_date": "2026-11-03T00:00:00+00:00",
+      "state": "success",
+      "started_at": "2026-12-20T05:47:43+00:00",
+      "finished_at": "2026-12-20T05:47:47+00:00",
+      "tasks": {
+        "extract": {
+          "state": "success",
+          "attempts": 1,
+          "pages": 8,
+          "records": 144
+        },
+        "transform": {
+          "state": "success",
+          "attempts": 1,
+          "rows": 144,
+          "sensors": 6
+        },
+        "load": {
+          "state": "success",
+          "attempts": 1,
+          "rows": 6,
+          "unchanged": true
+        }
+      },
+      "error": null,
+      "stats": {
+        "day": "2026-11-03",
+        "requests": 11,
+        "status_200": 8,
+        "status_429": 1,
+        "status_503": 2,
+        "status_other": 0,
+        "network_errors": 0,
+        "retries": 3,
+        "pages": 8,
+        "records": 144,
+        "waits_s": [
+          0.99,
+          0.794,
+          2.008
+        ],
+        "started_at": "2026-12-20T05:47:43+00:00",
+        "finished_at": "2026-12-20T05:47:47+00:00",
+        "longest_wait_s": 2.008
+      }
+    },
+    {
+      "dag_id": "week4_2026201143",
+      "run_id": "scheduled__2026-11-04T00:00:00+00:00__97a00716",
+      "day": "2026-11-04",
+      "logical_date": "2026-11-04T00:00:00+00:00",
+      "state": "success",
+      "started_at": "2026-12-20T05:47:47+00:00",
+      "finished_at": "2026-12-20T05:47:47+00:00",
+      "tasks": {
+        "extract": {
+          "state": "success",
+          "attempts": 1,
+          "pages": 8,
+          "records": 144
+        },
+        "transform": {
+          "state": "success",
+          "attempts": 1,
+          "rows": 144,
+          "sensors": 6
+        },
+        "load": {
+          "state": "success",
+          "attempts": 1,
+          "rows": 6,
+          "unchanged": true
+        }
+      },
+      "error": null,
+      "stats": {
+        "day": "2026-11-04",
+        "requests": 8,
+        "status_200": 8,
+        "status_429": 0,
+        "status_503": 0,
+        "status_other": 0,
+        "network_errors": 0,
+        "retries": 0,
+        "pages": 8,
+        "records": 144,
+        "waits_s": [],
+        "started_at": "2026-12-20T05:47:47+00:00",
+        "finished_at": "2026-12-20T05:47:47+00:00",
+        "longest_wait_s": 0.0
+      }
+    },
+    {
+      "dag_id": "week4_2026201143",
+      "run_id": "scheduled__2026-11-05T00:00:00+00:00__5e1d4d51",
+      "day": "2026-11-05",
+      "logical_date": "2026-11-05T00:00:00+00:00",
+      "state": "success",
+      "started_at": "2026-12-20T05:47:47+00:00",
+      "finished_at": "2026-12-20T05:47:49+00:00",
+      "tasks": {
+        "extract": {
+          "state": "success",
+          "attempts": 1,
+          "pages": 8,
+          "records": 144
+        },
+        "transform": {
+          "state": "success",
+          "attempts": 1,
+          "rows": 144,
+          "sensors": 6
+        },
+        "load": {
+          "state": "success",
+          "attempts": 1,
+          "rows": 6,
+          "unchanged": true
+        }
+      },
+      "error": null,
+      "stats": {
+        "day": "2026-11-05",
+        "requests": 10,
+        "status_200": 8,
+        "status_429": 0,
+        "status_503": 2,
+        "status_other": 0,
+        "network_errors": 0,
+        "retries": 2,
+        "pages": 8,
+        "records": 144,
+        "waits_s": [
+          0.651,
+          0.789
+        ],
+        "started_at": "2026-12-20T05:47:47+00:00",
+        "finished_at": "2026-12-20T05:47:49+00:00",
+        "longest_wait_s": 0.789
+      }
+    },
+    {
+      "dag_id": "week4_2026201143",
+      "run_id": "scheduled__2026-11-06T00:00:00+00:00__5593d2dc",
+      "day": "2026-11-06",
+      "logical_date": "2026-11-06T00:00:00+00:00",
+      "state": "success",
+      "started_at": "2026-12-20T05:47:49+00:00",
+      "finished_at": "2026-12-20T05:47:56+00:00",
+      "tasks": {
+        "extract": {
+          "state": "success",
+          "attempts": 1,
+          "pages": 8,
+          "records": 144
+        },
+        "transform": {
+          "state": "success",
+          "attempts": 1,
+          "rows": 144,
+          "sensors": 6
+        },
+        "load": {
+          "state": "success",
+          "attempts": 1,
+          "rows": 6,
+          "unchanged": true
+        }
+      },
+      "error": null,
+      "stats": {
+        "day": "2026-11-06",
+        "requests": 12,
+        "status_200": 8,
+        "status_429": 3,
+        "status_503": 1,
+        "status_other": 0,
+        "network_errors": 0,
+        "retries": 4,
+        "pages": 8,
+        "records": 144,
+        "waits_s": [
+          2.142,
+          0.533,
+          2.146,
+          2.117
+        ],
+        "started_at": "2026-12-20T05:47:49+00:00",
+        "finished_at": "2026-12-20T05:47:56+00:00",
+        "longest_wait_s": 2.146
+      }
+    },
+    {
+      "dag_id": "week4_2026201143",
+      "run_id": "scheduled__2026-11-07T00:00:00+00:00__38df1a1f",
+      "day": "2026-11-07",
+      "logical_date": "2026-11-07T00:00:00+00:00",
+      "state": "success",
+      "started_at": "2026-12-20T05:47:56+00:00",
+      "finished_at": "2026-12-20T05:47:56+00:00",
+      "tasks": {
+        "extract": {
+          "state": "success",
+          "attempts": 1,
+          "pages": 8,
+          "records": 144
+        },
+        "transform": {
+          "state": "success",
+          "attempts": 1,
+          "rows": 144,
+          "sensors": 6
+        },
+        "load": {
+          "state": "success",
+          "attempts": 1,
+          "rows": 6,
+          "unchanged": true
+        }
+      },
+      "error": null,
+      "stats": {
+        "day": "2026-11-07",
+        "requests": 8,
+        "status_200": 8,
+        "status_429": 0,
+        "status_503": 0,
+        "status_other": 0,
+        "network_errors": 0,
+        "retries": 0,
+        "pages": 8,
+        "records": 144,
+        "waits_s": [],
+        "started_at": "2026-12-20T05:47:56+00:00",
+        "finished_at": "2026-12-20T05:47:56+00:00",
+        "longest_wait_s": 0.0
+      }
+    }
+  ],
+  "summary": {
+    "total": 7,
+    "success": 7,
+    "failed": 0,
+    "requests": 69,
+    "status_429": 5,
+    "status_503": 8,
+    "retries": 13,
+    "longest_wait_s": 2.146
+  }
+}
