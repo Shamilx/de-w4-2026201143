@@ -1,0 +1,319 @@
+{
+  "totals": {
+    "days": 7,
+    "requests": 69,
+    "status_200": 56,
+    "status_429": 5,
+    "status_503": 8,
+    "status_other": 0,
+    "network_errors": 0,
+    "retries": 13,
+    "pages": 56,
+    "records": 1008,
+    "longest_wait_s": 2.141,
+    "total_wait_s": 17.046,
+    "run_id": "week4-backfill-2026-11-01_2026-11-07",
+    "days_requested": 7,
+    "failures": []
+  },
+  "days": [
+    {
+      "run_id": "week4-backfill-2026-11-01_2026-11-07",
+      "day": "2026-11-01",
+      "city": "Quba",
+      "pages": 8,
+      "records": 144,
+      "silver_path": "C:\\Users\\user\\de-w4-2026201143\\data\\silver\\day=2026-11-01\\readings.parquet",
+      "gold_path": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\day=2026-11-01\\gold.parquet",
+      "load": {
+        "day": "2026-11-01",
+        "rows": 6,
+        "count_before": 0,
+        "count_after": 6,
+        "day_count_before": 0,
+        "day_count_after": 6,
+        "checksum_before": "4207cedb2ccad706",
+        "checksum_after": "30072bcbde2b3b11",
+        "unchanged": false
+      },
+      "elapsed_s": 1.161,
+      "stats": {
+        "day": "2026-11-01",
+        "requests": 9,
+        "status_200": 8,
+        "status_429": 0,
+        "status_503": 1,
+        "status_other": 0,
+        "network_errors": 0,
+        "retries": 1,
+        "pages": 8,
+        "records": 144,
+        "waits_s": [
+          0.947
+        ],
+        "started_at": "2026-12-20T05:47:03+00:00",
+        "finished_at": "2026-12-20T05:47:04+00:00",
+        "longest_wait_s": 0.947
+      }
+    },
+    {
+      "run_id": "week4-backfill-2026-11-01_2026-11-07",
+      "day": "2026-11-02",
+      "city": "Quba",
+      "pages": 8,
+      "records": 144,
+      "silver_path": "C:\\Users\\user\\de-w4-2026201143\\data\\silver\\day=2026-11-02\\readings.parquet",
+      "gold_path": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\day=2026-11-02\\gold.parquet",
+      "load": {
+        "day": "2026-11-02",
+        "rows": 6,
+        "count_before": 6,
+        "count_after": 12,
+        "day_count_before": 0,
+        "day_count_after": 6,
+        "checksum_before": "4207cedb2ccad706",
+        "checksum_after": "6a76bbf66eba8055",
+        "unchanged": false
+      },
+      "elapsed_s": 0.213,
+      "stats": {
+        "day": "2026-11-02",
+        "requests": 8,
+        "status_200": 8,
+        "status_429": 0,
+        "status_503": 0,
+        "status_other": 0,
+        "network_errors": 0,
+        "retries": 0,
+        "pages": 8,
+        "records": 144,
+        "waits_s": [],
+        "started_at": "2026-12-20T05:47:04+00:00",
+        "finished_at": "2026-12-20T05:47:05+00:00",
+        "longest_wait_s": 0.0
+      }
+    },
+    {
+      "run_id": "week4-backfill-2026-11-01_2026-11-07",
+      "day": "2026-11-03",
+      "city": "Quba",
+      "pages": 8,
+      "records": 144,
+      "silver_path": "C:\\Users\\user\\de-w4-2026201143\\data\\silver\\day=2026-11-03\\readings.parquet",
+      "gold_path": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\day=2026-11-03\\gold.parquet",
+      "load": {
+        "day": "2026-11-03",
+        "rows": 6,
+        "count_before": 12,
+        "count_after": 18,
+        "day_count_before": 0,
+        "day_count_after": 6,
+        "checksum_before": "4207cedb2ccad706",
+        "checksum_after": "3f471ca972e97578",
+        "unchanged": false
+      },
+      "elapsed_s": 9.622,
+      "stats": {
+        "day": "2026-11-03",
+        "requests": 14,
+        "status_200": 8,
+        "status_429": 3,
+        "status_503": 3,
+        "status_other": 0,
+        "network_errors": 0,
+        "retries": 6,
+        "pages": 8,
+        "records": 144,
+        "waits_s": [
+          2.088,
+          2.077,
+          0.812,
+          2.134,
+          1.657,
+          0.565
+        ],
+        "started_at": "2026-12-20T05:47:05+00:00",
+        "finished_at": "2026-12-20T05:47:14+00:00",
+        "longest_wait_s": 2.134
+      }
+    },
+    {
+      "run_id": "week4-backfill-2026-11-01_2026-11-07",
+      "day": "2026-11-04",
+      "city": "Quba",
+      "pages": 8,
+      "records": 144,
+      "silver_path": "C:\\Users\\user\\de-w4-2026201143\\data\\silver\\day=2026-11-04\\readings.parquet",
+      "gold_path": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\day=2026-11-04\\gold.parquet",
+      "load": {
+        "day": "2026-11-04",
+        "rows": 6,
+        "count_before": 18,
+        "count_after": 24,
+        "day_count_before": 0,
+        "day_count_after": 6,
+        "checksum_before": "4207cedb2ccad706",
+        "checksum_after": "9b5bd347d4d5f27b",
+        "unchanged": false
+      },
+      "elapsed_s": 0.766,
+      "stats": {
+        "day": "2026-11-04",
+        "requests": 9,
+        "status_200": 8,
+        "status_429": 0,
+        "status_503": 1,
+        "status_other": 0,
+        "network_errors": 0,
+        "retries": 1,
+        "pages": 8,
+        "records": 144,
+        "waits_s": [
+          0.534
+        ],
+        "started_at": "2026-12-20T05:47:14+00:00",
+        "finished_at": "2026-12-20T05:47:15+00:00",
+        "longest_wait_s": 0.534
+      }
+    },
+    {
+      "run_id": "week4-backfill-2026-11-01_2026-11-07",
+      "day": "2026-11-05",
+      "city": "Quba",
+      "pages": 8,
+      "records": 144,
+      "silver_path": "C:\\Users\\user\\de-w4-2026201143\\data\\silver\\day=2026-11-05\\readings.parquet",
+      "gold_path": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\day=2026-11-05\\gold.parquet",
+      "load": {
+        "day": "2026-11-05",
+        "rows": 6,
+        "count_before": 24,
+        "count_after": 30,
+        "day_count_before": 0,
+        "day_count_after": 6,
+        "checksum_before": "4207cedb2ccad706",
+        "checksum_after": "5cbc5d5b103c6dbe",
+        "unchanged": false
+      },
+      "elapsed_s": 2.746,
+      "stats": {
+        "day": "2026-11-05",
+        "requests": 10,
+        "status_200": 8,
+        "status_429": 1,
+        "status_503": 1,
+        "status_other": 0,
+        "network_errors": 0,
+        "retries": 2,
+        "pages": 8,
+        "records": 144,
+        "waits_s": [
+          0.5,
+          2.048
+        ],
+        "started_at": "2026-12-20T05:47:15+00:00",
+        "finished_at": "2026-12-20T05:47:18+00:00",
+        "longest_wait_s": 2.048
+      }
+    },
+    {
+      "run_id": "week4-backfill-2026-11-01_2026-11-07",
+      "day": "2026-11-06",
+      "city": "Quba",
+      "pages": 8,
+      "records": 144,
+      "silver_path": "C:\\Users\\user\\de-w4-2026201143\\data\\silver\\day=2026-11-06\\readings.parquet",
+      "gold_path": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\day=2026-11-06\\gold.parquet",
+      "load": {
+        "day": "2026-11-06",
+        "rows": 6,
+        "count_before": 30,
+        "count_after": 36,
+        "day_count_before": 0,
+        "day_count_after": 6,
+        "checksum_before": "4207cedb2ccad706",
+        "checksum_after": "dc24a48099a53a17",
+        "unchanged": false
+      },
+      "elapsed_s": 1.73,
+      "stats": {
+        "day": "2026-11-06",
+        "requests": 10,
+        "status_200": 8,
+        "status_429": 0,
+        "status_503": 2,
+        "status_other": 0,
+        "network_errors": 0,
+        "retries": 2,
+        "pages": 8,
+        "records": 144,
+        "waits_s": [
+          0.938,
+          0.603
+        ],
+        "started_at": "2026-12-20T05:47:18+00:00",
+        "finished_at": "2026-12-20T05:47:19+00:00",
+        "longest_wait_s": 0.938
+      }
+    },
+    {
+      "run_id": "week4-backfill-2026-11-01_2026-11-07",
+      "day": "2026-11-07",
+      "city": "Quba",
+      "pages": 8,
+      "records": 144,
+      "silver_path": "C:\\Users\\user\\de-w4-2026201143\\data\\silver\\day=2026-11-07\\readings.parquet",
+      "gold_path": "C:\\Users\\user\\de-w4-2026201143\\data\\gold\\day=2026-11-07\\gold.parquet",
+      "load": {
+        "day": "2026-11-07",
+        "rows": 6,
+        "count_before": 36,
+        "count_after": 42,
+        "day_count_before": 0,
+        "day_count_after": 6,
+        "checksum_before": "4207cedb2ccad706",
+        "checksum_after": "88d915e67b4b0a9a",
+        "unchanged": false
+      },
+      "elapsed_s": 2.393,
+      "stats": {
+        "day": "2026-11-07",
+        "requests": 9,
+        "status_200": 8,
+        "status_429": 1,
+        "status_503": 0,
+        "status_other": 0,
+        "network_errors": 0,
+        "retries": 1,
+        "pages": 8,
+        "records": 144,
+        "waits_s": [
+          2.141
+        ],
+        "started_at": "2026-12-20T05:47:19+00:00",
+        "finished_at": "2026-12-20T05:47:22+00:00",
+        "longest_wait_s": 2.141
+      }
+    }
+  ],
+  "gold": {
+    "total_rows": 42,
+    "rows_by_day": {
+      "2026-11-01": 6,
+      "2026-11-02": 6,
+      "2026-11-03": 6,
+      "2026-11-04": 6,
+      "2026-11-05": 6,
+      "2026-11-06": 6,
+      "2026-11-07": 6
+    },
+    "checksum": "52dca2714582a0b7",
+    "top_exceedance": {
+      "sensor": "S56-2",
+      "day": "2026-11-07",
+      "exceed_hours": 8,
+      "max_pm25": 46.2,
+      "avg_temp_c": 13.07
+    }
+  }
+}
